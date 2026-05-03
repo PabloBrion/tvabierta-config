@@ -1,0 +1,13 @@
+[
+  {
+    "id": "tvpublica",
+    "name": "TV Pública",
+    "number": "7",
+    "category": "General",
+    "country": "AR",
+    "type": "HLS",
+    "streamUrl": "http://URL_NUEVA_AQUI/tvpublica.m3u8",
+    "logoUrl": "https://i.imgur.com/4hYYpiu.png",
+    "colorHex": "#1565C0"
+  }
+]
